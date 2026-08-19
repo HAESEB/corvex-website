@@ -3,6 +3,7 @@
 import { motion } from "framer-motion"
 import { MessageSquare, Camera, Cpu, FileText, Bell, CheckCircle, Truck, MapPin, Shield, Zap, Smartphone, Wifi } from "lucide-react"
 import { cn } from "@/lib/utils"
+import { FleetAvatar } from "@/components/fleet-avatar"
 
 const steps = [
   {
@@ -81,8 +82,10 @@ export function HowItWorks() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.6 }}
-          className="text-center max-w-3xl mx-auto mb-16 lg:mb-20"
+          className="text-center max-w-3xl mx-auto mb-16 lg:mb-20 relative"
         >
+          {/* Subtle fleet driver avatar */}
+          <FleetAvatar type="driver" position="top-right" size="md" />
           <span className="inline-block px-4 py-1.5 bg-corvex-primary/10 text-corvex-primary text-caption font-medium rounded-full mb-6">
             How It Works
           </span>

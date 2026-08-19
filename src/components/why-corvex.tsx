@@ -3,6 +3,7 @@
 import { motion } from "framer-motion"
 import { Shield, Truck, Target, Users, Zap, Award, CheckCircle } from "lucide-react"
 import { cn } from "@/lib/utils"
+import { FleetAvatar } from "@/components/fleet-avatar"
 
 const advantages = [
   {
@@ -53,8 +54,10 @@ export function WhyCorvex() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.6 }}
-          className="text-center max-w-3xl mx-auto mb-16 lg:mb-20"
+          className="text-center max-w-3xl mx-auto mb-16 lg:mb-20 relative"
         >
+          {/* Subtle fleet manager avatar */}
+          <FleetAvatar type="manager" position="top-right" size="md" />
           <span className="inline-block px-4 py-1.5 bg-corvex-corporateBlue/10 text-corvex-corporateBlue text-caption font-medium rounded-full mb-6">
             Why CORVEX
           </span>

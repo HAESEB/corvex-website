@@ -57,8 +57,9 @@ export function Footer() {
                 className="w-12 h-12"
                 priority={false}
               />
-              <span className="font-display font-bold text-xl lg:text-2xl text-white tracking-tight">
-                CORVEX
+              <span className="font-display font-bold text-xl lg:text-2xl tracking-tight flex flex-col leading-tight">
+                <span className="text-white">CORVEX</span>
+                <span className="text-corvex-corporateBlue">Fleet</span>
               </span>
             </Link>
 
@@ -151,7 +152,7 @@ export function Footer() {
               {[
                 { icon: MapPin, label: "Head Office", value: "Otjiwarongo, Otjozondjupa Region, Namibia" },
                 { icon: Phone, label: "Phone", value: "+264 81 123 4567" },
-                { icon: Mail, label: "Email", value: "info@corvexfleet.com" },
+                { icon: Mail, label: "Email", value: "haesebindustries.ltd@gmail.com" },
                 { icon: MessageSquare, label: "WhatsApp", value: "+264 81 123 4567" },
               ].map((contact, index) => (
                 <div key={index} className="flex items-start gap-3">

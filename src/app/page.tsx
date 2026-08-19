@@ -7,10 +7,12 @@ import { Industries } from "@/components/industries"
 import { WhyCorvex } from "@/components/why-corvex"
 import { Contact } from "@/components/contact"
 import { Footer } from "@/components/footer"
+import { LoadingScreen } from "@/components/loading-screen"
 
 export default function Home() {
   return (
     <>
+      <LoadingScreen />
       <Navigation />
       <main className="min-h-screen">
         <Hero />

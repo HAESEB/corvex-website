@@ -3,6 +3,7 @@
 import { motion } from "framer-motion"
 import { Pickaxe, Building2, Truck, Building, Factory, Shield, MapPin, CheckCircle } from "lucide-react"
 import { cn } from "@/lib/utils"
+import { FleetAvatar } from "@/components/fleet-avatar"
 
 const industries = [
   {
@@ -86,8 +87,10 @@ export function Industries() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.6 }}
-          className="text-center max-w-3xl mx-auto mb-16 lg:mb-20"
+          className="text-center max-w-3xl mx-auto mb-16 lg:mb-20 relative"
         >
+          {/* Subtle fleet operator avatar */}
+          <FleetAvatar type="operator" position="top-right" size="md" />
           <span className="inline-block px-4 py-1.5 bg-corvex-corporateBlue/10 text-corvex-corporateBlue text-caption font-medium rounded-full mb-6">
             Industries We Serve
           </span>
